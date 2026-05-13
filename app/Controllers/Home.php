@@ -6,6 +6,9 @@ class Home extends BaseController
 {
     public function index(): string
     {
-        return view('halo_view');
+        $data = [
+            'title' => 'Dashboard',
+        ];
+        return view('dashboard', $data);
     }
 }

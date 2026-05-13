@@ -9,6 +9,6 @@ class Halo extends BaseController
 {
     public function index()
     {
-        //
+        return view('halo_view');
     }
 }
